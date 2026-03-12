@@ -1,13 +1,11 @@
 [build-system]
-requires = ["setuptools"]
-build-backend = "setuptools.build_meta"
-
-[tool.setuptools]
-packages = ["kobodump"]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
 [project]
 name = "kobodump"
 version = "0.0.1"
+requires-python = ">=3.9"
 dependencies = [
     "click >= 8.1.3",
 ]

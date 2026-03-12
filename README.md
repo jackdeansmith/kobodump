@@ -4,15 +4,24 @@ Kobodump is a python command line tool for dumping hilights and annotations from
 
 ## Install
 
-Install kobodump directly from this repo by running: 
+Install kobodump directly from this repo using [uv](https://docs.astral.sh/uv/):
 
 ```
-$ python -m pip install "git+https://github.com/jackdeansmith/kobodump"
+$ uv tool install "git+https://github.com/jackdeansmith/kobodump"
 ```
 
 You can then run kobodump directly:
 ```
-$ muntertool --help
+$ kobodump --help
+```
+
+## Development
+
+```
+$ git clone https://github.com/jackdeansmith/kobodump
+$ cd kobodump
+$ uv sync
+$ uv run kobodump --help
 ```
 
 ## Usage 
